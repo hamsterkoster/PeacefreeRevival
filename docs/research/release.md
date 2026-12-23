@@ -165,7 +165,7 @@ It isn't endorsed by the developer, and it comes down if they ask. If it's easie
 2. **Release patches** (small): the shop's free-bomb texts; the save-name prefix with the one-time read of the old names; optionally the release version on the title. One build, all checks. Built 2026-10-31 (to-do 11, v21).
 3. **Browser test** (small): a renderer option in `play.py`; you measure WebGPU in your browser. If it passes, a GitHub Pages page with Ruffle becomes a to-do. Built 2026-10-31 (to-do 13): it didn't pass, so no browser version.
 4. **AIR app test** (small to medium; added 2026-10-31): the AIR SDK in `tools/`, an app descriptor, v19 packaged as a Windows app with its own runtime, and you play it. If it runs well, the release offers it next to the .swf. Built 2026-10-31 (to-do 12, step A, v21: it runs well); next an installer and a zip (step B).
-5. **Release package** (small): a release file name, such as `Peacefree-Revival-1.0.swf`; a README "Play" section for fans (download, get the projector, open the file); release notes. Then the "Before a public release" list in docs/todo.md. Built in to-do 14, steps A-B; published in step C (section 8).
+5. **Release package** (small): a release file name, such as `Peacefree-Revival-1.0.swf`; a README "Play" section for fans (download, get the projector, open the file); release notes. Then the "Before a public release" list (then in docs/todo.md, done in to-do 14). Built in to-do 14, steps A-B; published in step C (section 8).
 6. **Later:** ask Flashpoint's curators. Drafted on 2026-11-01 and skipped for now (section 8).
 
 ## Sources

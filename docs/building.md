@@ -3,7 +3,7 @@
 For developers: how the patches are made, and how to set up, build, check and release them. For players: [README.md](../README.md).
 
 ## Status
-Revival 1.0 was released on 2026-11-01 ([release page](https://github.com/hamsterkoster/PeacefreeRevival/releases/tag/v1.0)). What changed for players: [CHANGELOG.md](../CHANGELOG.md). Every patch, build and test: [NOTES.md](../NOTES.md). What's next: [todo.md](todo.md).
+Revival 1.0 was released on 2026-11-01 ([release page](https://github.com/hamsterkoster/PeacefreeRevival/releases/tag/v1.0)). What changed for players: [CHANGELOG.md](../CHANGELOG.md). Every patch, build and test: [NOTES.md](../NOTES.md). What's next: the [issues](https://github.com/hamsterkoster/PeacefreeRevival/issues).
 
 ## How it works
 The patches are edited copies of the game's classes in `src/`. `scripts/build.py` compiles them into a copy of the original .swf with ffdec and writes `patched/PeacefreeKong-vNN-name.swf`. The original file is never changed. The Windows app is that .swf packaged as it is with the AIR SDK, with its own runtime (`scripts/package_air.py`), and its installer and zip are made by `scripts/release_air.py`.
@@ -94,4 +94,4 @@ Make that app's two downloads next to its folder, an installer (`PeacefreeReviva
 
 ## Folders and docs
 - `original/`: the original .swf (not in the repo). `decompiled/`: ffdec's output. `src/`: our patched classes. `patched/`: built files, Windows apps and release files (not in the repo). `air/`: the Windows app's settings, icons, readme and installer script. `scripts/`: our build, check, packaging and play scripts. `tools/`: downloaded tools (not in the repo).
-- [NOTES.md](../NOTES.md): patch, build and test log. [research/](research/): findings by topic. [decisions.md](decisions.md): decisions and their reasons. [todo.md](todo.md): the to-do list. [CHANGELOG.md](../CHANGELOG.md): what changed for players. [THIRD-PARTY-NOTICES.txt](../THIRD-PARTY-NOTICES.txt): the game's parts by others and their licenses. `docs/images/`: the README's screenshot.
+- [NOTES.md](../NOTES.md): patch, build and test log. [research/](research/): findings by topic. [decisions.md](decisions.md): decisions and their reasons. [tracker.md](tracker.md): rules for the issues, which are the to-do list. [CHANGELOG.md](../CHANGELOG.md): what changed for players. [THIRD-PARTY-NOTICES.txt](../THIRD-PARTY-NOTICES.txt): the game's parts by others and their licenses. `docs/images/`: the README's screenshot.

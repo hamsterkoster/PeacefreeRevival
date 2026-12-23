@@ -7,7 +7,7 @@ Revive "Peacefree: Tactical Warfare" (by Helgravis, an abandoned Kongregate Flas
 3. Quality-of-life changes, no gameplay changes, then a public release of this Flash version for fans.
 4. Later: a refactored version (to-do 4 decides how) that's moddable (new levels, enemies, mechanics).
 
-Release 1.0 is public (the GitHub release `v1.0`, 2026-11-01). Don't build what's under "Later" in docs/todo.md until asked.
+Release 1.0 is public (the GitHub release `v1.0`, 2026-11-01). Don't build issues labelled `someday` until asked.
 
 ## User and environment
 - Windows 11, PowerShell in the VS Code terminal.
@@ -28,7 +28,8 @@ Release 1.0 is public (the GitHub release `v1.0`, 2026-11-01). Don't build what'
 Git doesn't track empty folders; each shows up in the repo once it holds files.
 
 ## Working style
-- One to-do per chat, built with the /build-issue skill (`/build-issue N`, or `/build-issue N, step B` for one step of a bigger to-do); new ones written with /add-issue.
+- Tracker: GitHub issues in hamsterkoster/PeacefreeRevival, board "Peacefree Revival" (org project 8); rules in docs/tracker.md. #N = To do N. The issues are public.
+- One issue per chat, built with the /build-issue skill (`/build-issue N`, or `/build-issue N, step B` for one step of a bigger issue); new ones written with /add-issue.
 - Commit after each working step; end a step with the finish-step skill.
 - If a change breaks the rebuild or the game, revert to the last working commit instead of piling on fixes.
 - Installing tools (into `tools/` or with winget) is fine; ask before anything else outside this folder or anything that can't be undone.
@@ -54,7 +55,7 @@ Git doesn't track empty folders; each shows up in the repo once it holds files.
 
 ## Status
 Done: To do 1-14 (latest build v21, latest AIR app `PeacefreeRevival-v21-release-9` with its installer and zip; release 1.0 published on 2026-11-01 as the GitHub release `v1.0`, its files from `patched/release/PeacefreeRevival-v21-release-9/`; to-do 10 is the release report, docs/research/release.md; 12 is the AIR app; 13 the browser test, failed; 4 is the refactor assessment, docs/research/refactor.md); what each added: CHANGELOG.md and NOTES.md.
-Next: nothing in this repo. The Flash revival and its v1.0 release are done. The next work is the refactor — a clean HTML5 rewrite (Phaser/Pixi, TypeScript) in a new repo (decision below); this repo stays the Flash version's home. The "Later" items in docs/todo.md live there.
+Next: nothing in this repo. The Flash revival and its v1.0 release are done. The next work is the refactor — a clean HTML5 rewrite (Phaser/Pixi, TypeScript) in a new repo (decision below); this repo stays the Flash version's home. The ideas kept for it: "Ideas for the rewrite" in docs/research/refactor.md. New work here: the In progress and Todo cards on the board (docs/tracker.md).
 
 ## Decisions
 One line per decision a chat must follow. Reasons, who decided and what was rejected: docs/decisions.md. The gitignore rules in Folder layout come from there too.
@@ -93,9 +94,9 @@ One line per decision a chat must follow. Reasons, who decided and what was reje
 - docs/building.md: for developers: status, how it works, setup, build, check and release steps.
 - CHANGELOG.md: what changed for players, per release (Keep a Changelog). LICENSE: MIT for our own work only. THIRD-PARTY-NOTICES.txt: the game's parts by others and their license texts.
 - docs/local.md: this PC's paths and commands (gitignored).
-- docs/todo.md: the to-do list; a bigger to-do has its own file in docs/todo/ with its Progress list.
+- docs/tracker.md: rules for the issues (the to-do list), and where the old to-do texts are.
 - docs/decisions.md: every decision with its reason.
-- docs/research/: findings by topic: game-code.md (the file, code map, content format, saves), premium.md, network.md, performance.md, release.md (to-do 10's release report: what goes in, form, player, permission, where, save names; the AIR SDK's terms and the AIR app, measured; section 7, before going public: the history search, what GitHub shows, the docs check; section 8, publishing: release 1.0, the logged-out check, the announcement drafts), refactor.md (to-do 4: the three refactor paths compared, the content-format verdict, and the decision — a clean HTML5 rewrite in a new repo).
+- docs/research/: findings by topic: game-code.md (the file, code map, content format, saves), premium.md, network.md, performance.md, release.md (to-do 10's release report: what goes in, form, player, permission, where, save names; the AIR SDK's terms and the AIR app, measured; section 7, before going public: the history search, what GitHub shows, the docs check; section 8, publishing: release 1.0, the logged-out check, the announcement drafts), refactor.md (to-do 4: the three refactor paths compared, the content-format verdict, the decision — a clean HTML5 rewrite in a new repo — and the ideas kept for it).
 - NOTES.md: patch, build and test log.
 
 ## Never in tracked files

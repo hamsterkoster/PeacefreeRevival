@@ -154,6 +154,18 @@ Honest caveats:
   rewrite) becomes the better long-term base despite the cost — a judgement call for when
   the refactor to-do is written.
 
+## Ideas for the rewrite (only if the user asks)
+Moved here from the old to-do list on 2026-12-23. They belong to the rewrite, not to the Flash version, so they
+have no issue in this repo.
+
+- **Gameplay changes, new levels, enemies and mechanics, and modding.** A content data format is worthwhile there:
+  extend the level text format (or move it to JSON) and give enemy/building numbers a data format with behaviour
+  hooks in code (above).
+- **Rebindable keys** (to-do 9's dropped step B), with the key names in on-screen texts taken from the bindings.
+  Each row of the Controls page's key a button that waits for the next key press; bindings in the `settings` save;
+  a key already in use swaps with the other action; P, Esc and 1-9 stay fixed; "Reset to defaults". Why not in the
+  Flash version: docs/decisions.md (2026-10-31); the texts that name keys: "Keys" in docs/research/game-code.md.
+
 ## Dead ends and rejected options (for a later chat)
 
 - **Path 1 (keep patching)** rejected as a refactor base: can't add classes (already hit),
